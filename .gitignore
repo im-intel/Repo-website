@@ -1,3 +1,4 @@
 .vercel/
+.vs/
 .env*
 !.env.example
