@@ -6,6 +6,7 @@ const SERVICES = Object.freeze({
   "ac-uninstallation": { name: "AC uninstallation visit", price: 399 },
   "gas-cooling-inspection": { name: "Gas & cooling inspection", price: 399 },
   "window-ac-servicing": { name: "Window AC servicing", price: 449 },
+  "truck-ac-servicing": { name: "Truck AC servicing", price: 900 },
   "ac-startup-repair": { name: "AC not turning on?", price: 299 }
 });
 
