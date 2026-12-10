@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Book trusted AC repair, servicing, installation and gas refills in Hyderabad. Clear per-visit prices and friendly local technicians.">
+  <title>Bharath Enterprises | AC service, made easy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17241f;
+      --muted: #68756f;
+      --green: #2f654e;
+      --green-dark: #244e3d;
+      --lime: #d7ed9f;
+      --paper: #f5f7f4;
+      --white: #fff;
+      --line: #e5e9e4;
+      --shadow: 0 18px 50px rgba(28, 50, 39, .09);
+      font-family: "DM Sans", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .wrap { width: min(1160px, calc(100% - 48px)); margin: 0 auto; }
+
+    .topbar { background: #e9f0e9; color: #355a47; text-align: center; padding: 9px 16px; font-size: 12px; font-weight: 600; letter-spacing: .025em; }
+    .topbar span { color: #738378; font-weight: 400; }
+    header { background: rgba(245, 247, 244, .94); position: sticky; top: 0; z-index: 4; border-bottom: 1px solid rgba(229, 233, 228, .8); backdrop-filter: blur(14px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font: 800 20px Manrope, sans-serif; letter-spacing: -.055em; }
+    .brand-mark { width: 35px; height: 35px; border-radius: 12px; display: grid; place-items: center; background: var(--green); color: white; }
+    .brand-mark svg { width: 21px; height: 21px; }
+    .nav-links { display: flex; align-items: center; gap: 32px; color: #5e6a64; font-size: 13px; font-weight: 600; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-action, .primary-button { background: var(--green); color: white; border: 0; border-radius: 10px; padding: 12px 17px; font-size: 13px; font-weight: 700; transition: background .2s, transform .2s; }
+    .nav-action:hover, .primary-button:hover { background: var(--green-dark); transform: translateY(-1px); }
+
+    .hero { padding: 48px 0 58px; }
+    .hero-panel { min-height: 434px; display: grid; grid-template-columns: 1.03fr .97fr; align-items: center; overflow: hidden; border-radius: 22px; background: #e8eee6; }
+    .hero-copy { padding: 54px 0 54px 58px; position: relative; z-index: 1; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: #82a873; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 470px; margin: 18px 0 17px; font: 700 clamp(38px, 5vw, 61px)/1.07 Manrope, sans-serif; letter-spacing: -.065em; }
+    h1 em { color: var(--green); font-style: normal; }
+    .hero-copy > p { max-width: 390px; margin-bottom: 25px; color: #64736a; font-size: 14px; line-height: 1.8; }
+    .hero-actions { display: flex; align-items: center; gap: 17px; }
+    .text-link { font-size: 12px; font-weight: 700; color: var(--green); }
+    .text-link span { display: inline-block; margin-left: 4px; transition: transform .2s; }
+    .text-link:hover span { transform: translateX(3px); }
+    .hero-photo { height: 100%; min-height: 434px; position: relative; }
+    .hero-photo::before { content: ""; position: absolute; z-index: 1; inset: 0 auto 0 0; width: 21%; background: linear-gradient(90deg, #e8eee6, transparent); }
+    .hero-photo img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: 54% center; }
+    .rating-card { position: absolute; z-index: 2; left: 3%; bottom: 25px; display: flex; align-items: center; gap: 11px; padding: 12px 16px; border: 1px solid rgba(255,255,255,.55); border-radius: 13px; background: rgba(255,255,255,.93); box-shadow: var(--shadow); backdrop-filter: blur(12px); }
+    .rating-icon { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: #f1f5e8; color: var(--green); }
+    .rating-icon svg { width: 18px; height: 18px; }
+    .rating-card strong { display: block; font-size: 12px; }
+    .rating-card small { color: var(--muted); font-size: 10px; }
+
+    .trust-row { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 7vw, 100px); padding: 24px 12px 34px; color: #56645c; font-size: 12px; font-weight: 600; }
+    .trust-item { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+    .trust-item svg { width: 17px; height: 17px; color: var(--green); }
+    .services { padding: 60px 0 76px; background: white; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 25px; }
+    h2 { margin: 10px 0 0; font: 700 clamp(27px, 3.2vw, 38px)/1.15 Manrope, sans-serif; letter-spacing: -.055em; }
+    .section-heading p { max-width: 360px; margin: 0 0 3px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .service-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 24px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-button { border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; color: #5d6862; background: white; font-size: 11px; font-weight: 600; transition: .2s; }
+    .filter-button:hover, .filter-button.active { border-color: var(--green); background: var(--green); color: white; }
+    .search { width: min(265px, 100%); position: relative; flex-shrink: 0; }
+    .search svg { width: 16px; height: 16px; position: absolute; top: 50%; left: 13px; transform: translateY(-50%); color: #839087; pointer-events: none; }
+    .search input { width: 100%; height: 39px; padding: 0 12px 0 37px; border: 1px solid var(--line); border-radius: 9px; outline: none; background: #fbfcfa; font-size: 11px; }
+    .search input:focus { border-color: #9db8a4; box-shadow: 0 0 0 3px rgba(47, 101, 78, .08); }
+    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 17px; }
+    .service-card { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: white; transition: transform .2s, box-shadow .2s; }
+    .service-card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(28, 50, 39, .09); }
+    .service-image { height: 144px; overflow: hidden; position: relative; background: #e9eee9; }
+    .service-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+    .service-card:hover .service-image img { transform: scale(1.04); }
+    .service-badge { position: absolute; top: 11px; left: 11px; padding: 6px 9px; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; background: rgba(255,255,255,.94); color: #43574a; font-size: 9px; font-weight: 700; }
+    .service-info { padding: 15px 15px 14px; }
+    .service-info h3 { margin: 0 0 6px; font: 700 14px Manrope, sans-serif; letter-spacing: -.025em; }
+    .service-info p { min-height: 34px; margin: 0 0 13px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .service-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid #eef0ed; padding-top: 12px; }
+    .price small { display: block; color: #87918a; font-size: 9px; }
+    .price strong { font: 700 15px Manrope, sans-serif; }
+    .book-button { border: 0; border-radius: 8px; padding: 9px 11px; background: #edf3eb; color: var(--green); font-size: 10px; font-weight: 700; transition: .2s; }
+    .book-button:hover { background: var(--green); color: white; }
+    .empty-state { grid-column: 1 / -1; padding: 45px 20px; border: 1px dashed #d9e1d9; border-radius: 14px; color: var(--muted); text-align: center; font-size: 13px; }
+    .price-note { margin: 17px 0 0; color: #8a948d; font-size: 10px; }
+
+    .promise { padding: 72px 0; }
+    .promise-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; padding: 42px; border-radius: 19px; background: #eaf0e8; }
+    .promise-panel h2 { max-width: 390px; margin-bottom: 11px; }
+    .promise-panel > div:first-child > p { max-width: 400px; margin-bottom: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .promise-points { display: grid; grid-template-columns: 1fr 1fr; gap: 21px 17px; }
+    .promise-point { display: flex; align-items: flex-start; gap: 10px; }
+    .check-icon { flex: 0 0 auto; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: white; color: var(--green); font-size: 12px; font-weight: 700; }
+    .promise-point strong { display: block; margin: 2px 0 4px; font-size: 11px; }
+    .promise-point small { color: var(--muted); font-size: 10px; line-height: 1.5; }
+
+    .contact-section { padding: 0 0 68px; }
+    .contact-panel { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 27px 32px; border-radius: 16px; background: var(--green); color: white; }
+    .contact-panel .eyebrow { color: var(--lime); }
+    .contact-panel h2 { margin: 8px 0 5px; font-size: 25px; }
+    .contact-panel p { margin: 0; color: rgba(255,255,255,.76); font-size: 11px; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .contact-actions a { display: inline-flex; align-items: center; gap: 8px; padding: 11px 14px; border: 1px solid rgba(255,255,255,.35); border-radius: 9px; color: white; font-size: 11px; font-weight: 700; transition: .2s; }
+    .contact-actions a:hover { background: rgba(255,255,255,.12); }
+    .contact-actions svg { width: 15px; height: 15px; }
+    footer { border-top: 1px solid var(--line); background: #fbfcfa; }
+    .footer-row { min-height: 69px; display: flex; align-items: center; justify-content: space-between; gap: 15px; color: #849087; font-size: 10px; }
+    .footer-brand { color: var(--ink); font: 800 14px Manrope, sans-serif; }
+    .footer-location { display: flex; align-items: center; gap: 5px; }
+    .footer-location svg { width: 13px; height: 13px; color: var(--green); }
+
+    .modal-backdrop { position: fixed; inset: 0; z-index: 10; display: none; place-items: center; padding: 20px; background: rgba(22, 36, 29, .45); backdrop-filter: blur(4px); }
+    .modal-backdrop.open { display: grid; }
+    .modal { width: min(100%, 450px); max-height: calc(100vh - 40px); overflow-y: auto; padding: 27px; border-radius: 17px; background: white; box-shadow: 0 24px 80px rgba(15, 32, 23, .22); }
+    .modal-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; margin-bottom: 19px; }
+    .modal-header h2 { margin: 0 0 6px; font-size: 22px; }
+    .modal-header p { margin: 0; color: var(--muted); font-size: 11px; }
+    .close-button { width: 30px; height: 30px; border: 0; border-radius: 9px; background: #f1f4f0; color: #526057; font-size: 19px; line-height: 1; }
+    .selected-service { margin-bottom: 17px; padding: 12px 14px; border-radius: 10px; background: #f0f5ee; color: var(--green-dark); font-size: 12px; font-weight: 700; }
+    .selected-service small { float: right; color: #66796b; font-size: 10px; font-weight: 500; }
+    .form-field { display: block; margin-bottom: 13px; color: #46534b; font-size: 11px; font-weight: 600; }
+    .form-field input { width: 100%; height: 42px; margin-top: 6px; padding: 0 11px; border: 1px solid var(--line); border-radius: 9px; outline: none; background: #fcfdfb; font-size: 12px; }
+    .form-field input:focus { border-color: #9db8a4; box-shadow: 0 0 0 3px rgba(47,101,78,.08); }
+    .form-field input[type="checkbox"] { width: auto; height: auto; margin: 0 7px 0 0; padding: 0; accent-color: var(--green); vertical-align: middle; }
+    .modal .primary-button { width: 100%; margin-top: 4px; padding: 13px; }
+    .form-note { margin: 12px 0 0; color: #89938c; text-align: center; font-size: 10px; line-height: 1.6; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (max-width: 880px) {
+      .hero-copy { padding-left: 37px; }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .promise-panel { gap: 28px; padding: 32px; }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 32px, 500px); }
+      .topbar { font-size: 10px; }
+      .nav { min-height: 64px; }
+      .brand { font-size: 18px; }
+      .nav-links { display: none; }
+      .nav-action { padding: 10px 12px; font-size: 11px; }
+      .hero { padding: 23px 0 23px; }
+      .hero-panel { grid-template-columns: 1fr; }
+      .hero-copy { padding: 31px 25px 22px; }
+      h1 { margin-top: 13px; font-size: 42px; }
+      .hero-copy > p { margin-bottom: 19px; font-size: 12px; }
+      .hero-photo { min-height: 230px; height: 230px; }
+      .hero-photo::before { inset: 0 0 auto; width: 100%; height: 25%; background: linear-gradient(#e8eee6, transparent); }
+      .rating-card { left: 17px; bottom: 15px; }
+      .trust-row { justify-content: flex-start; overflow-x: auto; gap: 25px; padding: 20px 2px 28px; }
+      .services { padding: 46px 0 54px; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .section-heading p { font-size: 12px; }
+      .service-toolbar { align-items: stretch; flex-direction: column-reverse; gap: 12px; }
+      .search { width: 100%; }
+      .filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
+      .filter-button { flex: 0 0 auto; }
+      .service-grid { gap: 11px; }
+      .service-image { height: 114px; }
+      .service-info { padding: 12px 11px 11px; }
+      .service-info h3 { font-size: 12px; }
+      .service-info p { min-height: 48px; font-size: 9px; }
+      .book-button { padding: 8px 9px; font-size: 9px; }
+      .price strong { font-size: 13px; }
+      .price-note { font-size: 9px; line-height: 1.6; }
+      .promise { padding: 48px 0; }
+      .promise-panel { grid-template-columns: 1fr; gap: 24px; padding: 25px 21px; }
+      .promise-points { gap: 17px 10px; }
+      .promise-point { gap: 7px; }
+      .promise-point strong { font-size: 10px; }
+      .promise-point small { font-size: 9px; }
+      .contact-section { padding-bottom: 44px; }
+      .contact-panel { align-items: flex-start; flex-direction: column; padding: 23px 20px; }
+      .contact-panel h2 { font-size: 22px; }
+      .footer-row { flex-wrap: wrap; justify-content: center; padding: 15px 0; }
+      .modal { padding: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Hyderabad AC care, without the hot air. <span>Reliable service, right at your doorstep.</span></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Bharath Enterprises home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M8.2 4.7 12 7l3.8-2.3M8.2 19.3 12 17l3.8 2.3M3.3 11l.9 4.4 4.1-1.6M20.7 13l-.9-4.4-4.1 1.6M3.3 13l.9-4.4 4.1 1.6M20.7 11l-.9 4.4-4.1-1.6"/></svg>
+        </span>
+        Bharath Enterprises
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Our services</a>
+        <a href="#why-us">Why Bharath</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-action" href="#services">Find a service <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Your neighbourhood AC experts</div>
+          <h1 id="hero-title">A little cooler.<br><em>A lot easier.</em></h1>
+          <p>From a quick clean to a not-so-quick repair, find trusted AC help across Hyderabad—with upfront prices and no guesswork.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#services">Explore services <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#contact">Talk to our team <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=85" alt="A technician carefully working on home cooling equipment">
+          <div class="rating-card">
+            <span class="rating-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></span>
+            <span><strong>Good service. Good people.</strong><small>Local help, when you need it</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-row wrap" aria-label="Our service benefits">
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>Background-checked pros</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Convenient appointment slots</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Upfront visit prices</div>
+    </div>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> Here to help you chill</div><h2 id="services-title">What does your AC need?</h2></div>
+          <p>Pick a service, check the visit price, and book with a local Hyderabad technician.</p>
+        </div>
+        <div class="service-toolbar">
+          <div class="filters" role="group" aria-label="Filter services">
+            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All services</button>
+            <button class="filter-button" type="button" data-filter="cleaning" aria-pressed="false">Cleaning</button>
+            <button class="filter-button" type="button" data-filter="repair" aria-pressed="false">Repair</button>
+            <button class="filter-button" type="button" data-filter="installation" aria-pressed="false">Installation</button>
+            <button class="filter-button" type="button" data-filter="gas" aria-pressed="false">Gas &amp; cooling</button>
+          </div>
+          <label class="search">
+            <span class="sr-only">Search AC services</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="service-search" type="search" placeholder="Search a service..." autocomplete="off">
+          </label>
+        </div>
+        <div class="service-grid" id="service-grid" aria-live="polite"></div>
+        <p class="price-note">Prices shown are the visit or inspection charge in INR. Parts, gas, and any additional work are quoted separately after inspection.</p>
+      </div>
+    </section>
+
+    <section class="promise wrap" id="why-us" aria-labelledby="promise-title">
+      <div class="promise-panel">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Neighbourhood service, done right</div>
+          <h2 id="promise-title">Good help shouldn't be hard to find.</h2>
+          <p>We make finding AC care around Hyderabad simple. Tell us what is going on and we will help you find the right kind of visit.</p>
+        </div>
+        <div class="promise-points">
+          <div class="promise-point"><span class="check-icon" aria-hidden="true">✓</span><span><strong>Clear visit charges</strong><small>Know the inspection price before you book.</small></span></div>
+          <div class="promise-point"><span class="check-icon" aria-hidden="true">✓</span><span><strong>Local technicians</strong><small>Service for homes across Hyderabad.</small></span></div>
+          <div class="promise-point"><span class="check-icon" aria-hidden="true">✓</span><span><strong>Easy to get in touch</strong><small>Send a request by email or call us.</small></span></div>
+          <div class="promise-point"><span class="check-icon" aria-hidden="true">✓</span><span><strong>Options that fit</strong><small>Cleaning, repairs, setup, and more.</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> We're happy to help</div>
+          <h2 id="contact-title">Let's get your cool back.</h2>
+          <p>Tell us what you need and our Hyderabad team will be in touch.</p>
+        </div>
+        <div class="contact-actions">
+          <a id="email-link" href="mailto:hello@bharathenterprises.example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span id="email-label">Email our team</span></a>
+          <a id="phone-link" href="tel:+910000000000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.7L7.7 9.5a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.7-.6l2.8.5a2 2 0 0 1 1.5 2.8Z"/></svg><span id="phone-label">Call our team</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <a class="footer-brand" href="#">Bharath Enterprises</a>
+      <span>Thoughtful AC care for Hyderabad homes.</span>
+      <span class="footer-location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Hyderabad, Telangana</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-header">
+        <div><h2 id="modal-title">Request a visit</h2><p>Share your details and preferred contact.</p></div>
+        <button class="close-button" id="close-modal" type="button" aria-label="Close booking form">×</button>
+      </div>
+      <div class="selected-service" id="selected-service"></div>
+      <form id="booking-form">
+        <label class="form-field">Your name<input id="customer-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Priya Reddy"></label>
+        <label class="form-field">Email or mobile number<input id="customer-contact" name="contact" type="text" autocomplete="email" required placeholder="How should we reach you?"></label>
+        <label class="form-field"><input id="booking-consent" name="consent" type="checkbox" required> I agree to Bharath Enterprises using my contact details to follow up about this booking.</label>
+        <button class="primary-button" type="submit">Send booking request <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-note">Your booking request is saved securely for the business. Please use real contact details so the team can follow up.</p>
+      <p class="form-note" id="booking-status" role="status" aria-live="polite" hidden></p>
+    </div>
+  </div>
+
+  <script>
+    // Replace these demo contact details with your real Hyderabad business contacts before publishing.
+    const BUSINESS_CONTACT = {
+      email: "hello@bharathenterprises.example",
+      phone: "+91 00000 00000"
+    };
+
+    const services = [
+      { id: "ac-diagnosis", name: "AC check-up & diagnosis", category: "repair", label: "Popular", price: 299, description: "Not cooling or making a strange noise? Start with a proper inspection.", image: "photo-1581092921461-eab62e97a780", alt: "An air conditioning service technician at work" },
+      { id: "split-ac-cleaning", name: "Split AC deep cleaning", category: "cleaning", label: "Fresh & clean", price: 499, description: "A thorough indoor-unit clean to clear dust and improve airflow.", image: "photo-1621905251918-48416bd8575a", alt: "A technician performing a detailed home service" },
+      { id: "water-leak-repair", name: "AC water-leak repair", category: "repair", label: "Quick fix", price: 349, description: "Inspection for drainage issues and water dripping indoors.", image: "photo-1581092795360-fd1ca04f0952", alt: "A professional inspecting a household appliance" },
+      { id: "ac-installation", name: "AC installation visit", category: "installation", label: "Set up", price: 699, description: "A site visit to plan a safe installation and check your space.", image: "photo-1621905252507-b35492cc74b4", alt: "An air conditioning technician preparing an installation" },
+      { id: "ac-uninstallation", name: "AC uninstallation visit", category: "installation", label: "Moving home?", price: 399, description: "Get your AC removal assessed and ready for your next move.", image: "photo-1581092580497-e0d23cbdf1dc", alt: "A technician handling home cooling equipment" },
+      { id: "gas-cooling-inspection", name: "Gas & cooling inspection", category: "gas", label: "Cooling issues", price: 399, description: "A cooling-performance check before any refrigerant work.", image: "photo-1581092160562-40aa08e78837", alt: "A service professional checking mechanical equipment" },
+      { id: "window-ac-servicing", name: "Window AC servicing", category: "cleaning", label: "All AC types", price: 449, description: "Cleaning and a basic health check for your window AC unit.", image: "photo-1581092334651-ddf26d9a09d0", alt: "A home service professional working on equipment" },
+      { id: "ac-startup-repair", name: "AC not turning on?", category: "repair", label: "Troubleshooting", price: 299, description: "Electrical and control inspection to track down startup problems.", image: "photo-1581092918056-0c4c3acd3789", alt: "An electrical technician troubleshooting equipment" }
+    ];
+
+    const serviceGrid = document.getElementById("service-grid");
+    const searchInput = document.getElementById("service-search");
+    const filterButtons = Array.from(document.querySelectorAll(".filter-button"));
+    const modal = document.getElementById("booking-modal");
+    const bookingForm = document.getElementById("booking-form");
+    let activeFilter = "all";
+    let selectedService = null;
+    let previouslyFocused = null;
+
+    function renderServices() {
+      const query = searchInput.value.trim().toLowerCase();
+      const filtered = services.filter((service) => {
+        const matchesFilter = activeFilter === "all" || service.category === activeFilter;
+        const matchesSearch = `${service.name} ${service.description} ${service.category}`.toLowerCase().includes(query);
+        return matchesFilter && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        serviceGrid.innerHTML = '<div class="empty-state">No services match that search. Try another word or choose a different category.</div>';
+        return;
+      }
+
+      serviceGrid.innerHTML = filtered.map((service) => {
+        return `
+          <article class="service-card">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/${service.image}?auto=format&fit=crop&w=700&q=75" alt="${service.alt}" loading="lazy">
+              <span class="service-badge">${service.label}</span>
+            </div>
+            <div class="service-info">
+              <h3>${service.name}</h3>
+              <p>${service.description}</p>
+              <div class="service-bottom">
+                <span class="price"><small>Visit from</small><strong>₹${service.price}</strong></span>
+                <button class="book-button" type="button" data-service="${service.id}">Book a visit <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    function openBooking(service) {
+      selectedService = service;
+      previouslyFocused = document.activeElement;
+      bookingForm.reset();
+      const submitButton = bookingForm.querySelector('button[type="submit"]');
+      submitButton.disabled = false;
+      submitButton.innerHTML = 'Send booking request <span aria-hidden="true">↗</span>';
+      const status = document.getElementById("booking-status");
+      status.textContent = "";
+      status.hidden = true;
+      document.getElementById("selected-service").innerHTML =
+        `${service.name}<small>Visit from ₹${service.price}</small>`;
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.getElementById("customer-name").focus();
+    }
+
+    function closeBooking() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      if (previouslyFocused) previouslyFocused.focus();
+    }
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        filterButtons.forEach((item) => {
+          const isActive = item === button;
+          item.classList.toggle("active", isActive);
+          item.setAttribute("aria-pressed", String(isActive));
+        });
+        renderServices();
+      });
+    });
+
+    searchInput.addEventListener("input", renderServices);
+    serviceGrid.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-service]");
+      if (button) openBooking(services.find((service) => service.id === button.dataset.service));
+    });
+    document.getElementById("close-modal").addEventListener("click", closeBooking);
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeBooking();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && modal.classList.contains("open")) closeBooking();
+    });
+
+    bookingForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!bookingForm.reportValidity() || !selectedService) return;
+      const name = document.getElementById("customer-name").value.trim();
+      const contact = document.getElementById("customer-contact").value.trim();
+      const submitButton = bookingForm.querySelector('button[type="submit"]');
+      const status = document.getElementById("booking-status");
+      submitButton.disabled = true;
+      status.hidden = true;
+      try {
+        const response = await fetch("/api/bookings", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            serviceId: selectedService.id,
+            name,
+            contact,
+            consent: document.getElementById("booking-consent").checked
+          })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.message || "We could not save your request.");
+        status.textContent = "Your request has been saved. The business can follow up using your contact details.";
+        status.hidden = false;
+        bookingForm.reset();
+        submitButton.textContent = "Request saved";
+      } catch (error) {
+        status.textContent = error.message || "We could not save your request. Please try again or contact the business directly.";
+        status.hidden = false;
+        submitButton.disabled = false;
+      }
+    });
+
+    document.getElementById("email-link").href = `mailto:${BUSINESS_CONTACT.email}`;
+    document.getElementById("email-link").setAttribute("aria-label", `Email ${BUSINESS_CONTACT.email}`);
+    document.getElementById("email-label").textContent = BUSINESS_CONTACT.email;
+    document.getElementById("phone-link").href = `tel:${BUSINESS_CONTACT.phone.replace(/[^\d+]/g, "")}`;
+    document.getElementById("phone-link").setAttribute("aria-label", `Call ${BUSINESS_CONTACT.phone}`);
+    document.getElementById("phone-label").textContent = BUSINESS_CONTACT.phone;
+
+    renderServices();
+  </script>
+</body>
+</html>
